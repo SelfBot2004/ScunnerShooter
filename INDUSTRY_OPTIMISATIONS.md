@@ -1,0 +1,5 @@
+# Optimisation decisions
+Adopt shared materials, trim sheets, atlas padding, LOD/HLOD, chunked MultiMesh batches, mesh simplification, static lighting, simple opaque shaders and bounded object pools first. Profile CPU and GPU separately; avoid overdraw, excess materials, transparent layers and expensive screen effects.
+Test occlusion culling on/off: CPU cost versus GPU savings depends on view and scene. Use spatially bounded batches to avoid drawing a whole world with one instance group. Compare texture formats supported by selected renderer/device.
+Use deterministic fictional chunk IDs, async resource loading with main-thread scene attachment budget, bounded cache and simplified collision. AI update staggering, sleep for distant entities, shared animation rigs, limited ragdolls, pre-authored destruction states, and save deltas.
+Do not build custom engine, floating origin, advanced parallax, or live GI without a measured need. Do not assume automatic LOD or occlusion eliminates all costs. See research/mobile-rendering.md.
