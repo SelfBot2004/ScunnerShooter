@@ -1,0 +1,2 @@
+# Benchmark harness specification
+Use deterministic synthetic fictional scenes and fixed camera replay. Expose renderer, resolution, prop/NPC counts, effects and seed. Export local JSON including schema, build commit, engine, renderer, device model, OS, frame-time percentiles, duration, memory metric definition, thermal state where available and missing-metric flags. Warm-up 60 seconds; separate cold start from sustained 20-minute measurement. No fabricated GPU timing. Run one setting at a time and a mixed stress pass. Harness not implemented yet.
