@@ -1,0 +1,4 @@
+# Environment design
+Visual target: authentic northern English brick, render, industrial styling, British street furniture, cloudy skies, vegetation and shopfront proportions. Use licensed generic reference images and original reusable assets. Recognisable exterior styling is the goal; playable street geometry and interiors are deliberately fictional, with no exact real-building entry/access information or tactical recreation.
+Demo footprint: a small fictional urban block with a pedestrian area and one original enterable shop-like interior. Subsequent fictional neighbourhoods: mixed commercial, industrial-style and residential-style zones, gated by sustained device performance.
+Environment art fidelity review: silhouette, facade materials, window rhythm, rooflines, street furniture, weathering and consistent scale. No collection of private property data or personal details. No copying proprietary imagery or signage without rights.
